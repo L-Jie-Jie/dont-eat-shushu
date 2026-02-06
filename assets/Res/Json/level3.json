@@ -1,0 +1,33 @@
+{
+  "curves": [
+    {
+      "startPoint": {
+        "x": -268,
+        "y": 586
+      },
+      "controlPoint": {
+        "x": -274,
+        "y": 292
+      },
+      "endPoint": {
+        "x": -250,
+        "y": 284
+      }
+    },
+    {
+      "startPoint": {
+        "x": -250,
+        "y": 284
+      },
+      "controlPoint": {
+        "x": -210,
+        "y": 236
+      },
+      "endPoint": {
+        "x": 270,
+        "y": 238
+      }
+    }
+  ],
+  "totalLength": 831.8831421413286
+}

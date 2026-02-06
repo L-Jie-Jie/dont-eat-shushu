@@ -1,0 +1,89 @@
+{
+  "curves": [
+    {
+      "startPoint": {
+        "x": -272,
+        "y": 576
+      },
+      "controlPoint": {
+        "x": -348,
+        "y": 482
+      },
+      "endPoint": {
+        "x": -268,
+        "y": 438
+      }
+    },
+    {
+      "startPoint": {
+        "x": -268,
+        "y": 438
+      },
+      "controlPoint": {
+        "x": -20,
+        "y": 440
+      },
+      "endPoint": {
+        "x": 292,
+        "y": 434
+      }
+    },
+    {
+      "startPoint": {
+        "x": 292,
+        "y": 434
+      },
+      "controlPoint": {
+        "x": 348,
+        "y": 406
+      },
+      "endPoint": {
+        "x": 287,
+        "y": 340
+      }
+    },
+    {
+      "startPoint": {
+        "x": 287,
+        "y": 340
+      },
+      "controlPoint": {
+        "x": 19,
+        "y": 350
+      },
+      "endPoint": {
+        "x": -259,
+        "y": 340
+      }
+    },
+    {
+      "startPoint": {
+        "x": -259,
+        "y": 340
+      },
+      "controlPoint": {
+        "x": -361,
+        "y": 296
+      },
+      "endPoint": {
+        "x": -267,
+        "y": 226
+      }
+    },
+    {
+      "startPoint": {
+        "x": -267,
+        "y": 226
+      },
+      "controlPoint": {
+        "x": -79,
+        "y": 240
+      },
+      "endPoint": {
+        "x": 301,
+        "y": 236
+      }
+    }
+  ],
+  "totalLength": 2111.6294826611556
+}
